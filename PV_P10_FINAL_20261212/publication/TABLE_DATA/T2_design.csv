@@ -1,0 +1,30 @@
+Block,Parameter or comparator,Setting
+CPU,Reference rows / stratum,50000
+CPU,Eval clusters,2048
+CPU,Caps / native contracts,25 / 7
+CPU,Policy cells / scheduled outcomes,6500 / 1331200
+GPU,Distinct workflows,512
+GPU,LLM / control trajectories,2048 / 6144
+GPU,Physical generation ceiling / model,10240
+E5,Logical and physical ceiling / model,1024 each
+GPU,Start / probe ceiling per model,21 / 27
+GPU,Primary / diagnostic,Qwen3-8B / Qwen3-4B
+GPU,Router,HYBRID; fixed historical seed map
+GPU,Session max workflows / window,32 / 3 h dispatch
+Robustness,Five seeds,80% paired stratified subsamples
+CPU comparator,FULL_MYOPIC,Native unchanged
+CPU comparator,IMMEDIATE_SUCCESS,Native unchanged
+CPU comparator,MIN_IMMEDIATE_LEAKAGE,Native unchanged
+CPU comparator,FULL_PIVOT,Native unchanged
+CPU comparator,RESTRICTED_MYOPIC,Native unchanged
+CPU comparator,RESTRICTED_PIVOT,Native unchanged
+CPU comparator,RESTRICTED_OPT,Native unchanged
+CPU comparator,CLAIRVOYANT,Native unchanged
+GPU comparator,LLM_CUM_EXACT,Native unchanged
+GPU comparator,LLM_PIVOT,Native unchanged
+GPU comparator,TASK_KNOWN_FULL_MYOPIC,Native unchanged
+GPU comparator,TASK_KNOWN_FULL_PIVOT,Native unchanged
+GPU comparator,SYMBOLIC_CUM_EXACT,Native unchanged
+GPU comparator,SYMBOLIC_PIVOT,Native unchanged
+GPU comparator,TFIDF_CUM_EXACT,Native unchanged
+GPU comparator,TFIDF_PIVOT,Native unchanged

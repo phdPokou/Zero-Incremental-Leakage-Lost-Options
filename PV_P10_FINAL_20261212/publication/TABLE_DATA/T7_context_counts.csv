@@ -1,0 +1,7 @@
+model,stage,contexts,structural_zero,clarify,abstain,grounding,invalid_unknown,candidate_omission,positive_support_loss,positive_clarify,positive_abstain,positive_grounding,positive_omission,positive_other
+Qwen3_8B,0,512,154,3,0,0,0,0,3,3,0,0,0,0
+Qwen3_8B,1,381,156,36,0,0,0,0,30,30,0,0,0,0
+Qwen3_8B,2,113,1,4,0,0,0,0,3,3,0,0,0,0
+Qwen3_4B,0,512,154,0,0,0,0,0,0,0,0,0,0,0
+Qwen3_4B,1,384,159,48,0,72,0,0,88,36,0,52,0,0
+Qwen3_4B,2,76,1,6,0,0,0,0,6,6,0,0,0,0

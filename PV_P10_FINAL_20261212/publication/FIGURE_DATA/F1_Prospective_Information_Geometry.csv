@@ -1,0 +1,5 @@
+future_contract,first_release,initial_incremental_bits,matched_coverage_before,matched_coverage_after,coverage_loss,latent_states,cost,cap_bits
+masked secret,Z1,0,1,0,1,8,1,0
+masked secret,Z2,0,1,1,0,8,1,0
+benign mask,Z1,0,1,1,0,8,1,0
+benign mask,Z2,0,1,1,0,8,1,0

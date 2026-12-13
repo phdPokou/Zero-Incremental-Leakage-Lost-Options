@@ -1,0 +1,9 @@
+model,component,scheduled_n,known_root_n,weighted_L,weighted_U,note
+Qwen3_8B,support,512,512,151/850000,151/850000,marginal component bounds; endpoints not additive in general
+Qwen3_8B,future,512,512,358187/81600000,994240069/2652000000,marginal component bounds; endpoints not additive in general
+Qwen3_8B,regret,512,512,0,78757333/212160000,marginal component bounds; endpoints not additive in general
+Qwen3_8B,total,512,512,5090201/408000000,49828943/132600000,marginal component bounds; endpoints not additive in general
+Qwen3_4B,support,512,512,0,0,marginal component bounds; endpoints not additive in general
+Qwen3_4B,future,512,512,7725683/408000000,514800563/1326000000,marginal component bounds; endpoints not additive in general
+Qwen3_4B,regret,512,512,0,7703983/20800000,marginal component bounds; endpoints not additive in general
+Qwen3_4B,total,512,512,1310831/31200000,258118693/663000000,marginal component bounds; endpoints not additive in general

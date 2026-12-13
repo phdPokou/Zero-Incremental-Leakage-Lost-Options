@@ -1,0 +1,3 @@
+model,certified_logical_reveals,charged_but_not_applied,logical_attempts,state
+Qwen3_8B,1024,0,1024,COMPLETE
+Qwen3_4B,1021,0,1021,COMPLETE

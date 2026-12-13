@@ -1,0 +1,5 @@
+Method,Eligible,Exact pairs,Base states,Method states,Base bytes,Method bytes
+Reachable threshold,30,28,836,797,694047,624859
+Incremental threshold,30,30,891,891,773055,699510
+Population,16,7,532,532,923119,266885
+Residual population,16,7,532,112,923119,65139

@@ -1,0 +1,9 @@
+Law,Contrast,Cap,Paired n,Exact pp,L pp,U pp
+TRAIN policy,ATTEST_EQUAL - BASE,1,1024,31.33,29.77,29.77
+TRAIN policy,attest_costly - base,1,--,0.00,--,--
+TRAIN policy,attest_costly_budget3 - base_budget3,1,--,31.33,--,--
+TRAIN policy,coarse - base,1,--,0.00,--,--
+Archive-reference policy,ATTEST_EQUAL - BASE,1,1024,10.77,10.44,10.44
+Archive-reference policy,attest_costly - base,1,--,0.00,--,--
+Archive-reference policy,attest_costly_budget3 - base_budget3,1,--,10.77,--,--
+Archive-reference policy,coarse - base,1,--,0.00,--,--
