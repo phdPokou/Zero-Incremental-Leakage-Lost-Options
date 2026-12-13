@@ -86,26 +86,25 @@ Deterministic proposers achieve higher completion at fixed selector on the const
 At a resolved root, the declared-law values satisfy
 
 $$
-0\leq J_P\leq J_R^*\leq Q_{\mathrm{cand}}^*\leq Q_{\mathrm{full}}^*\leq 1.
+0 \leq J_P \leq {J_R^*} \leq {Q_{\mathrm{cand}}^*} \leq {Q_{\mathrm{full}}^*} \leq 1.
 $$
 
-Here $Q_{\mathrm{full}}^*$ is the optimal full-catalogue value, $Q_{\mathrm{cand}}^*$ restricts only the current action to safe proposed candidates, $J_R^*$ is optimal under the committed proposal restrictions throughout, and $J_P$ is the implemented selector's value under those restrictions. The full-catalogue gap decomposes as
+Here ${Q_{\mathrm{full}}^*}$ is the optimal full-catalogue value, ${Q_{\mathrm{cand}}^*}$ restricts only the current action to safe proposed candidates, ${J_R^*}$ is optimal under the committed proposal restrictions throughout, and $J_P$ is the implemented selector's value under those restrictions. The full-catalogue gap decomposes as
 
 $$
 \begin{aligned}
-Q_{\mathrm{full}}^*-J_P
-&=\underbrace{Q_{\mathrm{full}}^*-Q_{\mathrm{cand}}^*}_{G_{\mathrm{support}}}\\
-&\quad+\underbrace{Q_{\mathrm{cand}}^*-J_R^*}_{G_{\mathrm{future}}}\\
-&\quad+\underbrace{J_R^*-J_P}_{R_{\mathrm{policy}}}.
+{Q_{\mathrm{full}}^*} - J_P
+&= \underbrace{{Q_{\mathrm{full}}^*} - {Q_{\mathrm{cand}}^*}}_{G_{\mathrm{support}}} \\
+&\quad + \underbrace{{Q_{\mathrm{cand}}^*} - {J_R^*}}_{G_{\mathrm{future}}} \\
+&\quad + \underbrace{{J_R^*} - J_P}_{R_{\mathrm{policy}}}.
 \end{aligned}
 $$
 
-Under a partially observed committed response map, a valid enclosure $L_R\leq J_R^*\leq U_R$ gives
+Under a partially observed committed response map, a valid enclosure $L_R \leq {J_R^*} \leq U_R$ gives
 
 $$
-G_{\mathrm{future}}\in[Q_{\mathrm{cand}}^*-U_R,\;Q_{\mathrm{cand}}^*-L_R].
+G_{\mathrm{future}} \in [{Q_{\mathrm{cand}}^*} - U_R,\; {Q_{\mathrm{cand}}^*} - L_R].
 $$
-
 | Metric | Qwen3-8B | Qwen3-4B |
 | --- | ---: | ---: |
 | Initial support loss, weighted mean (pp) | 0.018 | 0.000 |
