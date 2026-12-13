@@ -2,7 +2,6 @@
 
 ### Zero Incremental Leakage, Lost Options: The Geometry of Prospective Privacy in Tool-Using Large Language Model Agents
 
-**Frédy Pokou** · [ORCID 0000-0003-3913-3073](https://orcid.org/0000-0003-3913-3073)
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white) ![Runtime](https://img.shields.io/badge/Inference-local%20GGUF-475569) ![Integrity](https://img.shields.io/badge/Release-SHA--256-475569) ![Study scope](https://img.shields.io/badge/Study-exploratory-475569)
 
@@ -10,7 +9,22 @@ Research software and experimental evidence accompanying the manuscript above, p
 
 > **Central result.** A release can complete a task safely, preserve the current secret posterior on every supported outcome, and nevertheless eliminate feasible future tasks. Current disclosure alone is therefore not a sufficient state description for prospective privacy decisions.
 
-[Scientific overview](#scientific-overview) · [Results](#selected-results) · [Repository layout](#repository-layout) · [Reproduction](#reproduction) · [Evidence map](#evidence-map) · [Scope](#scientific-scope-and-limitations)
+[Download release](#download-the-versioned-release) · [Scientific overview](#scientific-overview) · [Results](#selected-results) · [Repository layout](#repository-layout) · [Reproduction](#reproduction) · [Evidence map](#evidence-map) · [Scope](#scientific-scope-and-limitations)
+
+---
+
+## Download the versioned release
+
+**Version:** [`v1.0.0`](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/tag/v1.0.0) · P10 campaign of 12 December 2026.
+
+The canonical ZIP archives are distributed as GitHub Release assets rather than committed to the Git history. Use the version-specific links below; the automatically generated GitHub source-code ZIP is not the sealed P10 engine.
+
+| Artifact | Size (bytes) | Contents |
+| --- | ---: | --- |
+| [Download engine ZIP](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/download/v1.0.0/PIVOT_P10_FINAL_CAMPAIGN_ENGINE.zip) | 54,556,169 | Original executable engine, native source archives, protocols and tests |
+| [Download results ZIP](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/download/v1.0.0/PIVOT_P10_PUBLIC_RESULTS.zip) | 1,950,498 | Sealed aggregate results, figures, tables and audit records |
+
+Verify the SHA-256 digests in [Reproduction](#reproduction) before extracting either archive. The version tag identifies the distribution; it does not change the exploratory scientific status of the campaign. While the repository is private, downloads require an account with repository access.
 
 ---
 
@@ -36,7 +50,7 @@ $$
 Here $a$ is an imposed authorized release, $H'$ its observable extension, and $b$ the declared public background. The same residual obligations, resources and privacy cap are used on both sides of the coverage comparison. The exact construction in the manuscript establishes $g(h,a)=0$ together with $\Delta_{\mathcal V}(h,a;c)>0$. This is a feasibility separation, not a new secret-sharing identity or a differential privacy result.
 
 <p align="center">
-  <img src="results/FIGURES_SIGNATURE/F1_Prospective_Information_Geometry.png" alt="Exact prospective privacy witness: equal immediate disclosure and unequal continuation feasibility" width="850">
+  <img src="figures/F1_Prospective_Information_Geometry.png" alt="Exact prospective privacy witness: equal immediate disclosure and unequal continuation feasibility" width="850">
 </p>
 <p align="center"><em>Exact finite-state illustration from the original P10 figure export. The blocked continuation is hypothetical, not an executed privacy violation.</em></p>
 
@@ -114,7 +128,7 @@ $$
 | Unweighted mean restricted-optimum interval width, initial → final (pp) | 40.765 → 37.040 | 40.897 → 36.919 |
 
 <p align="center">
-  <img src="results/FIGURES_SIGNATURE/F8_Anytime_Counterfactual_Identification.png" alt="Evolution of counterfactual identification bounds and positive future-loss certificates" width="850">
+  <img src="figures/F8_Anytime_Counterfactual_Identification.png" alt="Evolution of counterfactual identification bounds and positive future-loss certificates" width="850">
 </p>
 <p align="center"><em>Counterfactual identification under MASS-FIRST, original P10 export. Intervals describe incomplete identification, not sampling uncertainty.</em></p>
 
@@ -150,12 +164,15 @@ The study uses disclosure-modified Home Mortgage Disclosure Act (HMDA) loan/appl
 
 ## Repository layout
 
-The layout below keeps the original releases immutable while making the aggregate evidence directly browsable. Archive names are normalized for convenience; their bytes must remain unchanged. Extract `engine/` and `results/` from the corresponding ZIP files, as described below. The figure previews on this page refer to the extracted results tree.
+The Git repository contains the documentation and two figure previews in `figures/`. The versioned archives are attached to the GitHub release. The following tree describes the local workspace after downloading and extracting the two archives; `archives/`, `engine/` and `results/` need not be committed to Git. Archive names are normalized for convenience; their bytes must remain unchanged. The figure previews are separate copies of the original PNG assets and do not modify the sealed result tree.
 
 ```text
 .
 ├── README.md
-├── archives/
+├── figures/                          # Git-tracked figure previews
+│   ├── F1_Prospective_Information_Geometry.png
+│   └── F8_Anytime_Counterfactual_Identification.png
+├── archives/                        # downloaded release assets (local)
 │   ├── PIVOT_P10_FINAL_CAMPAIGN_ENGINE.zip
 │   └── PIVOT_P10_PUBLIC_RESULTS.zip
 ├── engine/                           # extracted, immutable source release
@@ -202,7 +219,21 @@ Three levels of reproduction are distinguished. Reading the aggregate evidence a
 
 ### 1. Verify and extract the release
 
-Run the following PowerShell commands from the repository root after placing the original archives in `archives/` with the names above. Use fresh extraction directories.
+From the [versioned release](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/tag/v1.0.0), download both attached ZIP files into a local `archives/` directory, retaining the exact names shown above. If the repository is private, use your authenticated browser to download the assets. Once the repository is public, the following PowerShell commands offer an alternative download method from the repository root (no GitHub token required).
+
+```powershell
+$ErrorActionPreference = 'Stop'
+$release = 'https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/download/v1.0.0'
+New-Item -ItemType Directory -Path .\archives -Force | Out-Null
+foreach ($name in @('PIVOT_P10_FINAL_CAMPAIGN_ENGINE.zip', 'PIVOT_P10_PUBLIC_RESULTS.zip')) {
+    $destination = Join-Path .\archives $name
+    if (-not (Test-Path -LiteralPath $destination)) {
+        Invoke-WebRequest -UseBasicParsing -Uri "$release/$name" -OutFile $destination
+    }
+}
+```
+
+Whether downloaded in the browser or via PowerShell, verify both original archives before extraction. Run the following from the repository root, using fresh extraction directories.
 
 ```powershell
 $ErrorActionPreference = 'Stop'
@@ -446,6 +477,6 @@ The executed scope is `AUTHOR_DIRECTED_ARCHIVE_LIMITED_FINAL_EXPLORATORY`.
 
 ## Data availability and responsible release
 
-The aggregate result package is designed to exclude individual source rows, prepared private populations, raw request/response journals, cluster identifiers and machine-local execution paths. The original source release contains nested native archives and historical evidence, which should be reviewed separately for redistribution suitability. The complete run directory is not intended for public upload. Do not publish `private/`, `gpu.sqlite`, machine-specific runtime locks or unredacted transcripts. Archive integrity is not a substitute for disclosure review.
+The versioned [release assets](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/tag/v1.0.0) provide the engine and aggregate result packages. The aggregate result package is designed to exclude individual source rows, prepared private populations, raw request/response journals, cluster identifiers and machine-local execution paths. The original source release contains nested native archives and historical evidence, which should be reviewed separately for redistribution suitability. The complete run directory is not intended for public upload. Do not publish `private/`, `gpu.sqlite`, machine-specific runtime locks or unredacted transcripts. Archive integrity is not a substitute for disclosure review.
 
 Full computational reproduction additionally requires the original prepared reference laws, frozen policies and local inference assets listed above. Their redistribution is not implied by the availability of the aggregate evidence. No software or data license is asserted here: applicable permissions for original code, third-party components, model weights and source datasets must be established separately.
