@@ -477,6 +477,58 @@ The executed scope is `AUTHOR_DIRECTED_ARCHIVE_LIMITED_FINAL_EXPLORATORY`.
 
 ## Data availability and responsible release
 
-The versioned [release assets](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/tag/v1.0.0) provide the engine and aggregate result packages. The aggregate result package is designed to exclude individual source rows, prepared private populations, raw request/response journals, cluster identifiers and machine-local execution paths. The original source release contains nested native archives and historical evidence, which should be reviewed separately for redistribution suitability. The complete run directory is not intended for public upload. Do not publish `private/`, `gpu.sqlite`, machine-specific runtime locks or unredacted transcripts. Archive integrity is not a substitute for disclosure review.
+### Original data sources and provenance
 
-Full computational reproduction additionally requires the original prepared reference laws, frozen policies and local inference assets listed above. Their redistribution is not implied by the availability of the aggregate evidence. No software or data license is asserted here: applicable permissions for original code, third-party components, model weights and source datasets must be established separately.
+The empirical evaluation uses publicly available, disclosure-modified loan/application records collected under the Home Mortgage Disclosure Act (HMDA). The source data originate from the Consumer Financial Protection Bureau (CFPB) and are accessible through the versioned DataLumos archive maintained by the Inter-university Consortium for Political and Social Research (ICPSR), University of Michigan.
+
+**Dataset reference:** Consumer Financial Protection Bureau. (2025). *HMDA Public Data (Starting in 2017)*. DataLumos, Version V1, published October 29, 2025.
+
+**Persistent identifier:** [https://doi.org/10.3886/E234943V1](https://doi.org/10.3886/E234943V1)
+
+The experimental campaign uses the following archived files:
+
+| Activity year | Original archive | File size | Experimental role | Source |
+| --- | --- | ---: | --- | --- |
+| 2022 | `2022_public_lar_csv.zip` | 837.1 MB | Historical reference populations and frozen TRAIN policies (B1) | [DataLumos — 2022 archive](https://www.datalumos.org/datalumos/project/234943/version/V1/view?path=/datalumos/234943/fcr:versions/V1/HDMA-public-data--starting-in-2017-/data/snapshot/2022_public_lar_csv.zip&type=file) |
+| 2023 | `2023_public_lar_csv.zip` | 595.6 MB | Archive reference populations and exploratory financial and agentic evaluation (B2) | [DataLumos — 2023 archive](https://www.datalumos.org/datalumos/project/234943/version/V1/view?path=/datalumos/234943/fcr:versions/V1/HDMA-public-data--starting-in-2017-/data/snapshot/2023_public_lar_csv.zip&type=file) |
+
+Additional documentation is available from the original HMDA publication platform:
+
+- [HMDA national loan-level datasets](https://ffiec.cfpb.gov/data-publication/snapshot-national-loan-level-dataset)
+- [HMDA public loan/application register field definitions](https://ffiec.cfpb.gov/documentation/publications/loan-level-datasets/lar-data-fields/)
+
+The exact archival input identities and associated provenance information are recorded in `TABLE_DATA/T1_provenance.csv` within the versioned aggregate results package. The corresponding preparation and reproducibility manifests bind the historical computational inputs.
+
+The 2022 raw-to-prepared replay was completed successfully. The 2023 campaign uses previously prepared archival populations. Neither archived snapshot was independently authenticated against the original official publication. Consequently, a newly downloaded file bearing the same activity year must not be assumed to reproduce the historical experimental input without verification.
+
+The mortgage evidence and reporting contracts, task arrivals, acceptance predicates, disclosure mechanisms and resource constraints are simulated research constructs. The evaluation does not reproduce actual lending procedures or assess individual borrowers.
+
+### Released research artifacts
+
+The versioned [PIVOT v1.0.0 release](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/tag/v1.0.0) provides the following artifacts:
+
+| Artifact | Contents |
+| --- | --- |
+| [Experimental engine](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/download/v1.0.0/PIVOT_P10_FINAL_CAMPAIGN_ENGINE.zip) | Version-locked source code, computational components, experimental protocols and verification routines |
+| [Aggregate scientific results](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/download/v1.0.0/PIVOT_P10_PUBLIC_RESULTS.zip) | Numerical evidence, figure data, publication tables, provenance records and audit manifests |
+| [SHA-256 checksums](https://github.com/phdPokou/Zero-Incremental-Leakage-Lost-Options/releases/download/v1.0.0/SHA256SUMS.txt) | Cryptographic fingerprints of the original distributed archives |
+
+The original HMDA archives are obtained separately from their archival provider rather than redistributed through this repository.
+
+### Responsible data handling
+
+The aggregate results package is designed to exclude individual source records, prepared private populations, raw request and response journals, cluster identifiers and machine-local execution paths.
+
+The original engine contains nested computational archives and historical evidence, whose redistribution remains subject to applicable permissions. The complete execution directory, private intermediate artifacts, inference ledgers and machine-specific runtime configurations are not included as public research outputs.
+
+Cryptographic integrity verification establishes artifact identity; it does not establish data anonymization, redistribution authorization or scientific validity.
+
+### Reproducibility conditions
+
+The released artifacts support source inspection, software contract testing, integrity verification and aggregate numerical analysis without requiring access to individual HMDA records or language model weights.
+
+Complete computational reproduction additionally requires the original locked reference populations, frozen policies, preparation artifacts and local inference assets specified in the reproduction instructions. Access to the raw HMDA archives is necessary for reconstructing data preparation but is not sufficient to recover every historical experimental input.
+
+The reported results correspond to an archive-limited exploratory evaluation. Neither independent temporal confirmation nor external validation is claimed.
+
+Access to the source datasets and redistribution of derived artifacts remain subject to the applicable terms of their respective providers. Availability of the research artifacts does not imply a license to redistribute third-party software, model weights or source datasets.
