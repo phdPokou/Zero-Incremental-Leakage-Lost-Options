@@ -10,7 +10,7 @@ Research software and experimental evidence accompanying the manuscript above, p
 
 > **Central result.** A release can complete a task safely, preserve the current secret posterior on every supported outcome, and nevertheless eliminate feasible future tasks. Current disclosure alone is therefore not a sufficient state description for prospective privacy decisions.
 
-[Scientific overview](#scientific-overview) · [Results](#selected-results) · [Repository layout](#repository-layout) · [Reproduction](#reproduction) · [Evidence map](#evidence-map) · [Scope](#scientific-scope-and-limitations) · [Citation](#citation)
+[Scientific overview](#scientific-overview) · [Results](#selected-results) · [Repository layout](#repository-layout) · [Reproduction](#reproduction) · [Evidence map](#evidence-map) · [Scope](#scientific-scope-and-limitations)
 
 ---
 
